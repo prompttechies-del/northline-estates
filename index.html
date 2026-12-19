@@ -131,7 +131,27 @@ html,body{overflow-x:clip}img,svg,video{max-width:100%}
 @media(max-width:760px){.w{padding-left:20px!important;padding-right:20px!important}nav{padding-left:20px!important;padding-right:20px!important}
 h1{overflow-wrap:break-word}section{scroll-margin-top:70px}input,select,button{font-size:16px}
 .btn{min-height:46px}[class*=grid],[class*=cards]{min-width:0}}
-</style><style id="nav-sc">.navsc nav{background:color-mix(in srgb,var(--ldbg) 88%,transparent)!important;backdrop-filter:blur(12px);mix-blend-mode:normal!important;color:var(--ldfg)!important;position:fixed!important;inset:0 0 auto!important;z-index:15!important;transition:background .3s}.navsc nav .logo,.navsc nav a{color:var(--ldfg)!important}.navsc nav>.btn{color:inherit}</style></head>
+</style><style id="nav-sc">.navsc nav{background:color-mix(in srgb,var(--ldbg) 88%,transparent)!important;backdrop-filter:blur(12px);mix-blend-mode:normal!important;color:var(--ldfg)!important;position:fixed!important;inset:0 0 auto!important;z-index:15!important;transition:background .3s}.navsc nav .logo,.navsc nav a{color:var(--ldfg)!important}.navsc nav>.btn{color:inherit}</style><style id="pro">
+h1,h2,h3{text-wrap:balance;letter-spacing:-.015em}p{text-wrap:pretty}
+.pgs h2,.pgh h1{letter-spacing:-.025em}
+.cd{box-shadow:0 1px 0 rgba(0,0,0,.02)}.cd h3{letter-spacing:-.01em}
+.crumb{font-size:13px;opacity:.7;margin:0 0 18px;display:flex;gap:8px}.crumb a{color:inherit}
+.pf{text-align:left;letter-spacing:normal;text-transform:none;background:var(--ldbg);color:var(--ldfg);padding:clamp(56px,8vw,90px) 0 28px;font-size:15px;margin:0}
+.pf .w{display:block}.pf .g{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px}
+.pf h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.6;margin:0 0 16px;font-weight:600}
+.pf a{color:inherit;text-decoration:none;opacity:.85}.pf a:hover{opacity:1;color:var(--ldacc)}
+.pf ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}.pf .t{max-width:34ch;opacity:.8;margin:16px 0 22px;line-height:1.6}
+.pf .logo{font-size:22px}.pf .cta{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--ldacc);color:var(--ldbg);font-weight:700;opacity:1}
+.pf .cta:hover{color:var(--ldbg);filter:brightness(1.08)}
+.pf .b{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid color-mix(in srgb,var(--ldfg) 18%,transparent);margin-top:48px;padding-top:22px;font-size:13px;opacity:.7}
+.pf .b span{max-width:70ch}.pf .b a{text-decoration:underline}
+#mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:14;display:none;align-items:center;justify-content:center;min-height:52px;border-radius:14px;background:var(--ldacc);color:var(--ldbg);font-weight:700;text-decoration:none;box-shadow:0 14px 34px -12px rgba(0,0,0,.55);transform:translateY(140%);transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.navsc #mcta{transform:none}
+#tt{position:fixed;right:20px;bottom:20px;z-index:13;width:46px;height:46px;border-radius:50%;border:0;background:var(--ldbg);color:var(--ldfg);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 8px 24px -10px rgba(0,0,0,.5)}
+.navsc #tt{opacity:1;pointer-events:auto}
+@media(max-width:820px){.pf .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pf .g>div:first-child{grid-column:1/-1}#mcta{display:flex}#tt{bottom:76px}body{padding-bottom:0}.pf{padding-bottom:90px}}
+@media(max-width:420px){.pf .g{grid-template-columns:minmax(0,1fr)}}
+</style></head>
 <body><div id="ld" aria-hidden="true"><span class="lg" style="--lgc:#c49a52"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="lg-d" d="M6 40V22L24 8l18 14v18"/><path class="lg-d" d="M17 40V28h14v12"/><path class="lg-f" d="M24 2l3 5h-6z"/></svg><b><span>Northline</span></b></span></div>
 <nav><a class="logo" href="./"><span class="lg" style="--lgc:#c49a52"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="lg-d" d="M6 40V22L24 8l18 14v18"/><path class="lg-d" d="M17 40V28h14v12"/><path class="lg-f" d="M24 2l3 5h-6z"/></svg></span> Northline<span style="color:var(--gold)">.</span></a><div class="mlinks"><a href="./" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><a class="btn" href="#lead" data-lead>Book a site visit</a><button class="burg" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mp"><i></i><i></i><i></i></button></nav>
 
@@ -184,7 +204,11 @@ h1{overflow-wrap:break-word}section{scroll-margin-top:70px}input,select,button{f
 <h2>Come see it standing.</h2><p>Tour a finished home this weekend and meet the engineer who will build yours.</p>
 <a class="btn" href="#lead" data-lead>Schedule a visit</a></div></section>
 
-<footer><div class="w">© 2026 Northline Estates. A design concept by TECHIES STUDIO; the company, people and prices are fictional. <span class="ts-credit">Designed &amp; built by Saahil Zameer Shaik · TECHIES STUDIO, a Prompt Techies company.</span><span id="cr"></span></div></footer>
+<footer class="pf"><div class="w"><div class="g"><div><a class="logo" href="./"><span class="lg" style="--lgc:#c49a52"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="lg-d" d="M6 40V22L24 8l18 14v18"/><path class="lg-d" d="M17 40V28h14v12"/><path class="lg-f" d="M24 2l3 5h-6z"/></svg></span> Northline<span style="color:var(--gold)">.</span></a><p class="t">Homes in Hyderabad with a fixed handover date, written into every contract.</p><a class="cta" href="#lead" data-lead>Book a site visit</a></div>
+<div><h4>Explore</h4><ul><li><a href="./">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Visit</h4><ul><li>Plot 44, Road No. 12, Banjara Hills, Hyderabad 500034</li><li>Every day · 9 am to 7 pm</li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+914048002008">+91 40 4800 2008</a></li><li><a href="mailto:homes@northline.in">homes@northline.in</a></li><li><a href="#" onclick="return false">Instagram</a></li><li><a href="#" onclick="return false">YouTube</a></li><li><a href="#" onclick="return false">LinkedIn</a></li></ul></div></div>
+<div class="b"><span>© 2026 Northline Estates. A design concept by TECHIES STUDIO; the company, people and prices are fictional.</span><span><span class="ts-credit" style="margin:0;display:inline">Designed &amp; built by Saahil Zameer Shaik · TECHIES STUDIO, a Prompt Techies company.</span> <span id="cr"></span></span></div></div></footer>
 <script>
 const P={
 "3":{a:"2,450 sq ft",p:"₹2.4 Cr",b:"3",h:"Dec 2027",r:[[20,20,200,150,"Living"],[220,20,140,150,"Kitchen"],[360,20,140,150,"Bed 1"],[20,170,160,170,"Bed 2"],[180,170,180,170,"Dining"],[360,170,140,170,"Bed 3"]]},
@@ -210,5 +234,5 @@ fm.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(fm));
 if(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value)){er.textContent='Please enter a valid email.';i.focus();return}if(i.type==='tel'&&i.value.replace(/\D/g,'').length<10){er.textContent='Please enter a 10-digit phone number.';i.focus();return}}
 try{const l=JSON.parse(localStorage.getItem(KEY)||'[]');l.push({...d,at:new Date().toString()});localStorage.setItem(KEY,JSON.stringify(l))}catch(_){}
 const n=document.createElement('div');n.className='ok';n.innerHTML='<svg viewBox="0 0 48 48"><path d="M12 25l8 8 16-17"/></svg><h3></h3>';n.querySelector('h3').textContent=OK.replace('{n}',d.name.split(' ')[0]);fm.replaceChildren(n)};
-}</script><div id="mp"><a href="./">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a class="btn" href="#lead" data-lead>Book a site visit</a></div><script>{const b=document.querySelector('.burg'),r=document.documentElement;b&&b.addEventListener('click',()=>{const o=r.classList.toggle('mopen');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')});document.querySelectorAll('#mp a').forEach(a=>a.addEventListener('click',()=>{r.classList.remove('mopen');b.setAttribute('aria-expanded','false')}))}</script><script>{const r=document.documentElement,u=()=>r.classList.toggle('navsc',scrollY>60);addEventListener('scroll',u,{passive:true});u()}</script></body>
+}</script><div id="mp"><a href="./">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a class="btn" href="#lead" data-lead>Book a site visit</a></div><script>{const b=document.querySelector('.burg'),r=document.documentElement;b&&b.addEventListener('click',()=>{const o=r.classList.toggle('mopen');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')});document.querySelectorAll('#mp a').forEach(a=>a.addEventListener('click',()=>{r.classList.remove('mopen');b.setAttribute('aria-expanded','false')}))}</script><script>{const r=document.documentElement,u=()=>r.classList.toggle('navsc',scrollY>60);addEventListener('scroll',u,{passive:true});u()}</script><a id="mcta" href="#lead" data-lead>Book a site visit</a><button id="tt" type="button" aria-label="Back to top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button><script>{const lm=document.getElementById('lm');document.querySelectorAll('.pf [data-lead],#mcta').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();lm.classList.add('open');lm.querySelector('input')&&lm.querySelector('input').focus()}))}</script></body>
 </html>
